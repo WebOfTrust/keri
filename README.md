@@ -44,7 +44,7 @@ Meeting ID: 847 2107 1832
 ### Specification calls
 
 - KERI/ACDC/CESR meets every second Tuesday of the month under the KERI Suite Working Group at the Trust over IP Foundation
-- did:webs meets every third Tuesday the month under the KERI Suite Working Group at the Trust over IP Foundation
+- did:webs meets every fourth Tuesday of the month under the KERI Suite Working Group at the Trust over IP Foundation
 
 See the Linux Foundation Calendar for meeting links.
 https://zoom-lfx.platform.linuxfoundation.org/meeting/92088406384?password=04468be4-e866-4b5a-9069-b0ddcc6e4967
